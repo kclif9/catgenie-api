@@ -64,6 +64,7 @@ class OperationState(IntEnum):
 
     IDLE = 0
     RUNNING = 1
+    PAUSED = 2
 
 
 class CleaningMode(IntEnum):
