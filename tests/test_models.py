@@ -35,6 +35,7 @@ class TestEnums:
     def test_operation_state_values(self) -> None:
         assert OperationState.IDLE == 0
         assert OperationState.RUNNING == 1
+        assert OperationState.PAUSED == 2
 
     def test_cleaning_mode_values(self) -> None:
         assert CleaningMode.AUTOMATIC == 0
